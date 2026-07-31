@@ -11,7 +11,7 @@ body{background:#0a0612;display:flex;justify-content:center;align-items:center;m
 .phone-shell{width:375px;height:812px;position:relative;overflow:hidden;border-radius:40px;box-shadow:0 0 0 2px #2a1f3d,0 0 60px rgba(120,60,200,0.4),0 30px 80px rgba(0,0,0,0.8);}
 .screen{position:absolute;inset:0;opacity:0;pointer-events:none;transition:opacity 0.4s ease;}
 .screen.active{opacity:1;pointer-events:all;}
-.hero-bg{position:absolute;inset:0;background:url('assets/seer.jpg') center top/cover no-repeat;}
+.hero-bg{position:absolute;inset:0;background:url('seer.jpg') center top/cover no-repeat;}
 .shine{position:absolute;top:0;left:-100%;width:60%;height:100%;background:linear-gradient(90deg,transparent,rgba(255,255,255,0.2),transparent);animation:shine 2.5s ease-in-out infinite;}
 @keyframes shine{0%{left:-100%}50%,100%{left:150%}}
 .topbar{position:absolute;top:0;left:0;right:0;height:50px;display:flex;align-items:center;justify-content:space-between;padding:12px 20px 0;z-index:20;}
@@ -71,7 +71,7 @@ body{background:#0a0612;display:flex;justify-content:center;align-items:center;m
 
 /* SCREEN 2: LOADING */
 #screen-loading{background:#080314;}
-.loading-bg{position:absolute;inset:0;background:url('assets/seer.jpg') center top/cover no-repeat;}
+.loading-bg{position:absolute;inset:0;background:url('seer.jpg') center top/cover no-repeat;}
 .loading-vignette{position:absolute;inset:0;background:linear-gradient(to bottom,rgba(5,2,15,0.25) 0%,transparent 12%,transparent 78%,rgba(5,2,15,0.55) 100%);z-index:1;}
 .loading-headline{position:absolute;top:76px;left:0;right:0;text-align:center;z-index:10;padding:0 40px;transition:opacity 0.35s ease;}
 .loading-headline h2{font-family:'Cinzel',serif;font-size:22px;font-weight:700;color:white;line-height:1.35;animation:textPulse 2s ease-in-out infinite alternate;text-shadow:0 0 28px rgba(160,120,255,1),0 2px 8px rgba(0,0,0,0.95);}
@@ -97,7 +97,7 @@ body{background:#0a0612;display:flex;justify-content:center;align-items:center;m
 
 /* SCREEN 3: RESULT */
 #screen-result{background:#080314;}
-.result-hero{position:absolute;inset:0;background:url('assets/seer.jpg') center top/cover no-repeat;}
+.result-hero{position:absolute;inset:0;background:url('seer.jpg') center top/cover no-repeat;}
 .result-fade{position:absolute;inset:0;background:linear-gradient(to bottom,transparent 0%,transparent 28%,rgba(5,2,12,0.55) 48%,rgba(5,2,12,0.92) 63%,#050210 78%);}
 .result-headline{position:absolute;top:70px;left:0;right:0;text-align:center;z-index:10;padding:0 40px;}
 .result-headline h2{font-family:'Cinzel',serif;font-size:20px;font-weight:700;color:white;text-shadow:0 0 28px rgba(160,120,255,0.9),0 2px 8px rgba(0,0,0,0.95);}
@@ -378,7 +378,7 @@ body{background:#0a0612;display:flex;justify-content:center;align-items:center;m
 <script>
 
 const FAFI={king:1,human:1,white:1,eye:1,monkey:2,native:2,spirit:2,chief:2,money:2,water:3,accident:3,frog:3,sex:3,dead:4,turkey:4,fortune:4,bed:4,tiger:5,fight:5,strong:5,ox:6,gentleman:6,milk:6,lion:7,thief:7,chicken:7,stick:7,pig:8,drunk:8,fat:8,moon:9,baby:9,devil:9,round:9,owl:9,egg:10,train:10,boat:10,grave:10,tree:11,wood:11,flower:11,bicycle:11,woman:12,duck:12,fire:12,fish:13,ghost:13,old:14,fox:14,nurse:14,horse:15,knife:15,bird:15,house:16,coffin:16,pigeon:16,letter:16,diamond:17,queen:17,star:17,pearl:17,rain:18,servant:18,butterfly:18,silver:18,girl:19,smoke:19,bread:19,hand:19,cat:20,sky:20,music:20,minister:20,elephant:21,stranger:21,nose:21,teeth:21,rat:22,car:22,ship:22,shoe:22,foot:22,doctor:23,head:23,hair:23,crown:23,mouth:24,purse:24,hole:24,church:25,boxer:25,hospital:25,bee:26,funeral:26,general:26,bush:26,dog:27,police:27,medicine:27,sardine:28,surprise:28,child:28,tear:29,crocodile:38,firework:38,stadium:38,balloon:38,sangoma:39,soccer:39,teacher:39,birth:40,clock:40,snail:40,river:40,cattle:41,planet:41,cave:41,monster:41,tornado:42,spear:42,umbrella:42,camel:42,door:42,army:43,thunder:43,rabbit:43,turtle:43,shark:44,injury:44,mud:44,football:45,computer:45,jewelry:45,wrestler:45,storm:45};
-const AVATARS=[{icon:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="2.6"/></svg>',name:'The Seer',img:'assets/seer.jpg',phrases:['Reading your vision...','The crystal speaks...','Numbers emerging...']},{icon:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="6.5" cy="10.5" rx="1.6" ry="2"/><ellipse cx="10" cy="7.5" rx="1.6" ry="2"/><ellipse cx="14" cy="7.5" rx="1.6" ry="2"/><ellipse cx="17.5" cy="10.5" rx="1.6" ry="2"/><path d="M12 12.5c-2.4 0-4.3 1.8-4.3 3.9 0 1.5 1.3 2.3 2.7 2.3.9 0 1.1-.5 1.6-.5s.7.5 1.6.5c1.4 0 2.7-.8 2.7-2.3 0-2.1-1.9-3.9-4.3-3.9Z"/></svg>',name:'The Fafi',img:'assets/fafi.png',phrases:['Consulting the spirits...','Fafi wisdom flowing...','Ancient numbers rising...']},{icon:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 4 14h6l-1 8 9-12h-6l1-8Z"/></svg>',name:'The Oracle',img:'assets/oracle.png',phrases:['Processing your dream...','AI energy converging...','Lucky numbers locked...']}];
+const AVATARS=[{icon:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="2.6"/></svg>',name:'The Seer',img:'seer.jpg',phrases:['Reading your vision...','The crystal speaks...','Numbers emerging...']},{icon:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="6.5" cy="10.5" rx="1.6" ry="2"/><ellipse cx="10" cy="7.5" rx="1.6" ry="2"/><ellipse cx="14" cy="7.5" rx="1.6" ry="2"/><ellipse cx="17.5" cy="10.5" rx="1.6" ry="2"/><path d="M12 12.5c-2.4 0-4.3 1.8-4.3 3.9 0 1.5 1.3 2.3 2.7 2.3.9 0 1.1-.5 1.6-.5s.7.5 1.6.5c1.4 0 2.7-.8 2.7-2.3 0-2.1-1.9-3.9-4.3-3.9Z"/></svg>',name:'The Fafi',img:'fafi.png',phrases:['Consulting the spirits...','Fafi wisdom flowing...','Ancient numbers rising...']},{icon:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 4 14h6l-1 8 9-12h-6l1-8Z"/></svg>',name:'The Oracle',img:'oracle.png',phrases:['Processing your dream...','AI energy converging...','Lucky numbers locked...']}];
 const BAD_WORDS=['fuck','shit','bitch','crap'];
 let selAvatar=-1,currentNums=[],lastDream='',storyOpen=false,selectedNums=new Set(),includeBonus=false;
 const ODDS=[0,7.5,65,650,6000,55000,390000];
